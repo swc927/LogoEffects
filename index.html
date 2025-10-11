@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Logo Effects by SWC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Logo Effects <span class="by">by SWC</span></h1>
+    <div class="actions">
+      <button id="btn-surprise" title="Randomise everything">Surprise me</button>
+      <button id="btn-reset" title="Reset to defaults">Reset</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel left">
+      <div class="uploader" id="drop-area">
+        <input type="file" id="file-input" accept="image/*" hidden>
+        <div class="uploader-inner">
+          <p class="hint">Drop an image here or</p>
+          <button id="btn-browse">Choose file</button>
+          <p class="sub">PNG JPG SVG supported</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="group">
+          <label>Preset</label>
+          <select id="preset">
+            <option value="pulse">Pulse glow</option>
+            <option value="rgb">RGB split</option>
+            <option value="wave">Wave wobble</option>
+            <option value="glitch">Datamosh glitch</option>
+            <option value="sparkles">Sparkle shower</option>
+            <option value="outline">Outline aura</option>
+            <option value="spin">Spin</option>
+            <option value="bounce">Bounce</option>
+          </select>
+        </div>
+
+        <div class="grid-2">
+          <div class="group">
+            <label>Speed <span id="speed-val">1.0</span>x</label>
+            <input type="range" id="speed" min="0.1" max="3" step="0.1" value="1">
+          </div>
+          <div class="group">
+            <label>Intensity <span id="intensity-val">0.7</span></label>
+            <input type="range" id="intensity" min="0" max="1" step="0.01" value="0.7">
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="group">
+            <label>Scale <span id="scale-val">1.0</span>x</label>
+            <input type="range" id="scale" min="0.5" max="2" step="0.01" value="1">
+          </div>
+          <div class="group">
+            <label>Glow strength <span id="glow-val">20</span>px</label>
+            <input type="range" id="glow" min="0" max="60" step="1" value="20">
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="group">
+            <label>Background</label>
+            <select id="background">
+              <option value="radial-1">Radial aurora</option>
+              <option value="radial-2">Coral dusk</option>
+              <option value="linear-1">Linear horizon</option>
+              <option value="linear-2">Midnight fade</option>
+              <option value="solid-0">Solid carbon</option>
+            </select>
+          </div>
+          <div class="group">
+            <label>Canvas size</label>
+            <select id="size">
+              <option value="auto">Auto fit</option>
+              <option value="512">512</option>
+              <option value="720">720</option>
+              <option value="1080">1080</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <button id="btn-play" class="primary">Play</button>
+          <button id="btn-pause">Pause</button>
+          <button id="btn-frame">Download PNG</button>
+          <button id="btn-record">Record 5s WebM</button>
+        </div>
+        <p class="note">Tip: You can combine preset plus sliders. Randomise for a quick inspiration.</p>
+      </div>
+    </section>
+
+    <section class="panel right">
+      <div class="stage-wrap">
+        <canvas id="stage" width="1024" height="576"></canvas>
+        <div id="status" class="status">Ready for your image</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div>Local only no uploads leave no trace</div>
+    <div>Made for creators who love luminous gradients</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
