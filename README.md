@@ -20,3 +20,7 @@ The app is a single HTML page wired to styles.css and app.js. Rendering uses a 2
 
 ## Licence
 MIT
+
+## Tool update
+
+Add a low-motion logo preset with reduced speed, intensity and glow.
